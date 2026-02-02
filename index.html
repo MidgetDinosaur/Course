@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Unreal Engine 5 Learning Path</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Interactive Study Guide</p>
+        <h1>Learn Unreal Engine 5 with a guided, hands-on path</h1>
+        <p class="subtitle">
+          Explore the essentials of UE5 with bite-sized lessons, practice tasks, and quick self-checks.
+        </p>
+        <div class="hero-actions">
+          <button id="start-path" class="primary">Start the learning path</button>
+          <button id="shuffle-lesson" class="ghost">Shuffle a lesson</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Today’s focus</h2>
+        <p id="today-focus">Set up your project and learn the editor layout.</p>
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p class="progress-text" id="progress-text">0 of 6 lessons completed</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Learning path</h2>
+          <p>Follow the recommended order or jump to any lesson.</p>
+        </div>
+        <div id="lesson-grid" class="lesson-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Practice checklist</h2>
+          <p>Track the tasks you complete while building muscle memory.</p>
+        </div>
+        <div id="practice-list" class="practice-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Quick self-check</h2>
+          <p>Answer the prompt and compare with the reference answer.</p>
+        </div>
+        <div class="quiz-card">
+          <div>
+            <h3 id="quiz-question">Which panel lets you place and organize actors?</h3>
+            <p class="quiz-help">Write your answer, then reveal the guide response.</p>
+            <textarea id="quiz-input" placeholder="Type your answer here..."></textarea>
+            <div class="quiz-actions">
+              <button id="reveal-answer" class="primary">Reveal answer</button>
+              <button id="next-question" class="ghost">Next prompt</button>
+            </div>
+          </div>
+          <div class="answer" id="quiz-answer" hidden>
+            <h4>Guide response</h4>
+            <p id="answer-text">Use the World Outliner to select and organize actors in the level.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Keep experimenting inside Unreal Engine 5. Save a copy of this guide and make it your own.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

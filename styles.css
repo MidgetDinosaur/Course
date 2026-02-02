@@ -1,0 +1,262 @@
+:root {
+  color-scheme: light;
+  --bg: #0f172a;
+  --panel: #111827;
+  --card: #1f2937;
+  --accent: #38bdf8;
+  --accent-dark: #0284c7;
+  --text: #f8fafc;
+  --muted: #cbd5f5;
+  --border: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top left, #1e1b4b, #0f172a 55%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3.5rem clamp(1.5rem, 4vw, 4rem);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.2rem;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 34rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.primary,
+.ghost {
+  border: none;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary {
+  background: linear-gradient(120deg, var(--accent), #818cf8);
+  color: #0b1120;
+  box-shadow: 0 12px 25px rgba(56, 189, 248, 0.4);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.primary:hover,
+.ghost:hover {
+  transform: translateY(-2px);
+}
+
+.hero-card {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  min-width: min(22rem, 100%);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.hero-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.progress {
+  background: #0b1120;
+  border-radius: 999px;
+  height: 0.7rem;
+  overflow: hidden;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, var(--accent), #22c55e);
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+main {
+  padding: 0 clamp(1.5rem, 4vw, 4rem) 4rem;
+  display: grid;
+  gap: 2.5rem;
+}
+
+.panel {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  backdrop-filter: blur(12px);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.panel-header p {
+  color: var(--muted);
+}
+
+.lesson-grid {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.lesson-card {
+  background: var(--card);
+  border-radius: 1.2rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  display: grid;
+  gap: 0.8rem;
+}
+
+.lesson-card h3 {
+  font-size: 1.05rem;
+}
+
+.lesson-card ul {
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.lesson-card button {
+  margin-top: 0.5rem;
+  width: fit-content;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.practice-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.practice-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.practice-item input {
+  accent-color: var(--accent);
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.practice-item span {
+  color: var(--muted);
+}
+
+.quiz-card {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  background: var(--card);
+  padding: 1.8rem;
+  border-radius: 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  background: #0b1120;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  padding: 0.8rem;
+  margin-top: 0.8rem;
+  resize: vertical;
+}
+
+.quiz-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.answer {
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 0.8rem;
+  padding: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1.5rem 3rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .hero-actions,
+  .quiz-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
